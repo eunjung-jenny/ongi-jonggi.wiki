@@ -1,1 +1,16 @@
-Welcome to the ongi-jonggi wiki!
+온기종기 프로젝트 위키 페이지입니다!
+
+[공고](http://www.ictchallenge.kr/) 
+
+
+[브레인스토밍](https://www.mindmeister.com/1556060688?t=GfjgQOMjIh&f=email_share_map&utm_medium=email&utm_source=share_map)
+
+[인터뷰지](https://docs.google.com/spreadsheets/d/1nJShd7YcQvVln-rDexjDIkOR6WMDkTJtpepnUUUfEoM/edit#gid=0)
+
+[프로토타이핑](https://docs.google.com/presentation/d/1cwtkx84tCB-8D7kWbybR6yWg6ojRpS_1BrzyV2f5XbU/edit#slide=id.p)
+
+[회의록](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+[자료조사]()
+
+
