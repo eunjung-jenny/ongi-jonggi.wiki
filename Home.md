@@ -11,6 +11,6 @@
 
 [회의록](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-[자료조사]()
+[자료조사](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%EC%9E%90%EB%A3%8C%EC%A1%B0%EC%82%AC)
 
 
