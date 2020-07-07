@@ -15,3 +15,4 @@
 
 [유사 서비스 조사](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%EC%9C%A0%EC%82%AC-%EC%84%9C%EB%B9%84%EC%8A%A4)
 
+[천하제일UI대회](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%EC%B2%9C%ED%95%98%EC%A0%9C%EC%9D%BCUI%EB%8C%80%ED%9A%8C)
