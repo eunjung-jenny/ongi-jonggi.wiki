@@ -13,4 +13,5 @@
 
 [자료조사](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%EC%9E%90%EB%A3%8C%EC%A1%B0%EC%82%AC)
 
+[유사 서비스 조사](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%EC%9C%A0%EC%82%AC-%EC%84%9C%EB%B9%84%EC%8A%A4)
 
