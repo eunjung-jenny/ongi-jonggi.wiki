@@ -5,4 +5,5 @@
 
 [🤨Unani](https://ovenapp.io/project/0heOTr2seL8bLy8vPS23v0XBX3DgwUEV#A1zRo) : 앱(사용자용)
 [🤨Unani](https://ovenapp.io/project/DVUlDFYTQ3BRHAksWZqO7SMT6LctYgxk#OVMIb) : 웹(기관용)
-[😒Kenny](https://ovenapp.io/view/rMXYB5mmdvcWz2A764rxmZM6spXGnt58/)
+
+[😒Kenny 앱](https://ovenapp.io/view/rMXYB5mmdvcWz2A764rxmZM6spXGnt58/)
