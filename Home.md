@@ -18,3 +18,5 @@
 [천하제일UI대회](https://github.com/eunjung-jenny/ongi-jonggi/wiki/%EC%B2%9C%ED%95%98%EC%A0%9C%EC%9D%BCUI%EB%8C%80%ED%9A%8C)
 
 [ERD version 1](https://www.erdcloud.com/d/huJgbpmEv9diMgTug)
+
+[간략한 기획안] (https://docs.google.com/document/d/1zb7blg9Xvq6v_RCKlfgbAQdsDo9u-_g8Vk4Cb8RCaPc/edit?usp=sharing)
