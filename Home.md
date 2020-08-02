@@ -19,4 +19,4 @@
 
 [ERD version 1](https://www.erdcloud.com/d/huJgbpmEv9diMgTug)
 
-[간략한 기획안] (https://docs.google.com/document/d/1zb7blg9Xvq6v_RCKlfgbAQdsDo9u-_g8Vk4Cb8RCaPc/edit?usp=sharing)
+[간략한 기획안](https://docs.google.com/document/d/1zb7blg9Xvq6v_RCKlfgbAQdsDo9u-_g8Vk4Cb8RCaPc/edit?usp=sharing)
